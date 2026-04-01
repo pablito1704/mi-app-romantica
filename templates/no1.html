@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Segura?</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <img src="{{ url_for('static', filename='no.gif') }}">
+
+    <h1>¿Segura? Piénsalo otra vez 😏</h1>
+
+    <div class="btn">
+        <a href="{{ url_for('si') }}">SI</a>
+        <a href="{{ url_for('no2') }}" id="btn-random">NO</a>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

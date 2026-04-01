@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Me aceptas la salida?</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <img src="{{ url_for('static', filename='index.gif') }}">
+
+    <h1>¿Puedo salir contigo baby? 💗🥰</h1>
+    <p>Prometo risas y momentos inolvidables 😉</p>
+
+    <div class="btn">
+        <a href="{{ url_for('si') }}">SI</a>
+        <a href="{{ url_for('no1') }}">NO</a>
+    </div>
+
+</div>
+
+<audio id="music" loop>
+    <source src="{{ url_for('static', filename='music.mp3') }}">
+</audio>
+
+<button id="play-music">🎵</button>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
